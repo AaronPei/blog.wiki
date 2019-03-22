@@ -5,3 +5,6 @@
 
 ### OpenStack相关笔记
 [Cloud init入门](https://github.com/AaronPei/blog/wiki/Cloud-init%E5%85%A5%E9%97%A8)
+
+#### Ceph相关
+[ceph故障排除:"rbd: error: image still has watchers"]()
